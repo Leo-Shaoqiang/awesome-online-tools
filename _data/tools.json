@@ -1009,6 +1009,14 @@
     "url": "https://attendancecalculator.org"
   },
   {
+    "category": "Education Tools",
+    "description": "Free browser word puzzle with a daily hive of seven letters and an unlimited mode; find words that use the center letter.",
+    "featured": false,
+    "name": "Spelling Bee Game",
+    "pricing": "Free",
+    "url": "https://spellingbeeonline.org/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
