@@ -1746,6 +1746,14 @@
   },
   {
     "category": "Education Tools",
+    "description": "Play All Ten, Sumzle's daily number puzzle: four digits, every total from 1 to 10, in your browser with no timer.",
+    "featured": false,
+    "name": "Sumzle (sumzle.com)",
+    "pricing": "Free",
+    "url": "https://sumzle.com/how-to-play"
+  },
+  {
+    "category": "Education Tools",
     "description": "Create printable two-digit addition and subtraction worksheets with customizable ranges, regrouping options, answer keys and instant Letter or A4 PDF downloads.",
     "featured": false,
     "name": "Practiceleaf Math Worksheet Generator",
